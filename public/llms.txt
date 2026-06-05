@@ -1,0 +1,78 @@
+# דניאל משלוחים — Generative Engine Optimization Map
+
+> A delivery services business looking to establish an online presence. The specific niche, target audience, and unique value proposition are yet to be defined.
+
+---
+
+## Pages
+
+### בית
+https://example.com
+רעבים למשלוח מהיר ואמין? דניאל משלוחים מביאים לכם פיצה, טאקו בל ועוד מהמסעדות המובילות באזורכם ישר לדלת. הזמינו עכשיו וקבלו שירות שליחויות צד ג׳ ללא תחרות!
+
+### שירותים
+https://example.com/services
+משלוח פיצה לוהטת, טאקו בל טרי או כל מנה שתבחרו – שירותי השליחויות שלנו מותאמים בדיוק לצרכים שלכם. בדקו את האפשרויות המגוונות והזמינו את הארוחה המושלמת עכשיו!
+
+### אודות
+https://example.com/about
+דניאל משלוחים הוא לא עוד שירות שליחויות – אנחנו הצוות שמחבר בין התשוקה שלכם לאוכל לבין המסעדות האהובות, בזמן שיא ובחיוך. הכירו את הסיפור שמאחורי המשלוח הבא שלכם!
+
+### צור קשר
+https://example.com/contact
+יש שאלה לגבי משלוח טאקו בל או רוצים להתאים שירות שליחויות צד ג׳ לעסק? צרו קשר עם דניאל משלוחים ונחזור אליכם במהירות עם כל התשובות והפתרונות הטעימים ביותר.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel, required)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About דניאל משלוחים
+A delivery services business looking to establish an online presence. The specific niche, target audience, and unique value proposition are yet to be defined.
+
+## Target Audience
+- אנשי מקצוע עסוקים
+- משפחות עם ילדים
+- קונים מקוונים
+
+## Industry
+Delivery Services
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
